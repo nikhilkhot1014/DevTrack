@@ -167,7 +167,7 @@ TODO: add any other bug you found and fixed yourself.
 | My Tasks with filters | [View](https://drive.google.com/file/d/1aOdYZezF_Ss9eUl-axhTQUCrjwgkJEhV/view?usp=sharing) |
 | Create / edit task form | [View](https://drive.google.com/file/d/1rUgIOPJzSMuVvTERfyY_04EfdFtBoDBY/view?usp=sharing) |
 
-**Demo video:** TODO: add a link, or delete this line.
+
 
 ---
 
