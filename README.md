@@ -144,8 +144,6 @@ They run against a separate `devtrack_test` database and cover registration, log
 | A client could change a task's owner through `PUT` | `req.body` went straight to the update | Added a whitelist of editable fields |
 | Frontend broke after API responses were wrapped as `{ success, message, data }` | Axios auth functions expected a flat object | Updated them to read `response.data.data` |
 
-TODO: add any other bug you found and fixed yourself.
-
 ---
 
 ## Known limitations
@@ -176,19 +174,21 @@ TODO: add any other bug you found and fixed yourself.
 Tool used: the **Code0** VS Code extension.
 
 **Task 1: TODO (for example "Security review of the authentication code")**
-- **What I asked Code0:** TODO
-- **How it helped:** TODO
-- **What I independently verified:** TODO
+- **What I asked Code0:** 
+- **How it helped:** 
+- **What I independently verified:** 
 - **Final outcome:** TODO (what I kept, changed or rejected)
 
 **Task 2: TODO**
-- **What I asked Code0:** TODO
-- **How it helped:** TODO
-- **What I independently verified:** TODO
-- **Final outcome:** TODO
+- **What I asked Code0:** 
+- **How it helped:** 
+- **What I independently verified:** 
+- **Final outcome:** 
 
 **Task 3: TODO**
-- **What I asked Code0:** TODO
-- **How it helped:** TODO
-- **What I independently verified:** TODO
-- **Final outcome:** TODO
+- **What I asked Code0:** 
+- **How it helped:** 
+- **What I independently verified:** 
+- **Final outcome:** Successful
+
+TODO:Code0 returned "Credit balance is too low", mention that you contacted Frigga Cloud Labs, and describe only the work Code0 actually completed.
