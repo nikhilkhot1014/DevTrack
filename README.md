@@ -175,8 +175,6 @@ TODO: add any other bug you found and fixed yourself.
 
 Tool used: the **Code0** VS Code extension.
 
-TODO: write 3 to 5 tasks where you really used Code0, using this format. Only include what Code0 actually answered.
-
 **Task 1: TODO (for example "Security review of the authentication code")**
 - **What I asked Code0:** TODO
 - **How it helped:** TODO
