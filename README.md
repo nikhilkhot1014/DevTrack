@@ -6,7 +6,7 @@ Built for the Frigga Cloud Labs Software Developer Intern technical assessment.
 
 **Problem it solves:** developers juggle bug fixes, features and deadlines that end up scattered across notes and chats. DevTrack gives each developer one personal place to record, prioritise and track tasks.
 
-**Author:** TODO: Nikhil Shivaji Khot · **Repository:** https://github.com/nikhilkhot1014/DevTrack
+**Author:** Nikhil Shivaji Khot · **Repository:** https://github.com/nikhilkhot1014/DevTrack
 
 ---
 
